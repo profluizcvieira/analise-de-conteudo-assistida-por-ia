@@ -1,0 +1,32 @@
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Proteção ética: evita envio acidental de transcrições, corpus ou relatórios reais ao GitHub
+entrevistas/
+corpus/
+dados_pesquisa/
+relatorios_gerados/
+saida/
+output/
+*.docx
+*.doc
+*.pdf
+*.rtf
+*.csv
+*.xlsx
+dados_bardin*.json
+painel_interativo_bardin*.html
+grafico_*.svg
+grafico_*.png

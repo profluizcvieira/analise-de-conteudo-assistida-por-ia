@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Análise de Conteúdo Assistida por IA (Método de Bardin)"
+message: "Se você utilizar este agente/guia em sua pesquisa ou disciplina, por favor cite-o conforme os metadados abaixo."
+type: software
+version: "1.3.0"
+date-released: "2026-12-11"
+license: MIT
+authors:
+  - family-names: "Vieira"
+    given-names: "Luiz Carlos"
+    email: "luizcarlos.v@gmail.com"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+    # affiliation: "Sua Instituição"
+keywords:
+  - "análise de conteúdo"
+  - "Laurence Bardin"
+  - "pesquisa qualitativa"
+  - "inteligência artificial generativa"
+  - "integridade científica"
+  - "Portaria CNPq 2.664/2026"
+  - "Antigravity"
+abstract: >-
+  Co-piloto metodológico interativo para conduzir pesquisas qualitativas pela
+  Análise de Conteúdo de Laurence Bardin em suas três fases (Pré-Análise,
+  Exploração do Material e Tratamento dos Resultados), com Modo Aluno e Modo
+  Pesquisador, auditoria crítica de aderência do corpus e categorização,
+  elementos visuais e relatório acadêmico em observância à Portaria CNPq nº
+  2.664/2026.
+repository-code: "https://github.com/profluizcvieira/analise-de-conteudo-assistida-por-ia"

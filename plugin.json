@@ -1,0 +1,17 @@
+{
+  "name": "bardin-analise-conteudo",
+  "displayName": "Análise de Conteúdo Assistida por IA (Bardin)",
+  "version": "1.3.0",
+  "author": {
+    "name": "Luiz Carlos Vieira",
+    "url": "https://github.com/profluizcvieira"
+  },
+  "repository": "https://github.com/profluizcvieira/analise-de-conteudo-assistida-por-ia",
+  "description": "Co-piloto metodológico interativo para guiar pesquisadores e estudantes pelas três fases da Análise de Conteúdo de Laurence Bardin (Pré-Análise, Exploração do Material e Tratamento dos Resultados), com auditoria crítica de aderência do corpus e erros categóricos, validação obrigatória de categorias, tabelas, gráficos e relatório analítico padrão periódico científico em observância à Portaria CNPq nº 2.664/2026.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Iniciar uma Análise de Conteúdo de Bardin no Modo Aluno (didático passo a passo)",
+    "Iniciar uma Análise de Conteúdo de Bardin no Modo Pesquisador (fluxo ágil e rigoroso)",
+    "Explicar as 3 fases da Análise de Conteúdo de Bardin antes de começar minha análise"
+  ]
+}
